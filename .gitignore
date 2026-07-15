@@ -1,0 +1,11 @@
+# Variables de entorno
+.env
+
+# Archivos de configuración sensibles
+config/database.php
+config/Conexion seguraconservidor.php
+
+# Extras recomendados
+vendor/
+*.log
+node_modules/

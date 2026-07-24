@@ -43,18 +43,18 @@ sistema-proyectos/
 
 ---
 
-## ⚙️ Instalación local
+## Instalación local
 
 1. Clona el repositorio dentro de tu carpeta `htdocs` (si usas XAMPP):
    bash
    git clone https://github.com/tu-usuario/sistema-proyectos.git
    ```
 
-2. Crea el archivo `.env` en la raíz del proyecto (usa `.env.example` como guía) con tus credenciales de base de datos.
+2. Crea el archivo `.env` en la raíz del proyecto con tus credenciales de base de datos.
 
-3. Crea la base de datos en MySQL/phpMyAdmin e importa el archivo `.sql` correspondiente (si aplica).
+3. Crea la base de datos en MySQL/phpMyAdmin e importa el archivo .sql correspondiente.
 
-4. Configura `config/database.php` con los datos de conexión.
+4. Configura config/database.php con los datos de conexión.
 
 5. Levanta Apache y MySQL desde XAMPP y accede a:
    
@@ -63,18 +63,17 @@ sistema-proyectos/
 
 ---
 
-## 🔒 Seguridad
+## Seguridad
 
-Las credenciales de base de datos y variables sensibles se manejan mediante un archivo `.env`, el cual **no se incluye en el repositorio** por motivos de seguridad. Consulta `.env.example` para conocer las variables necesarias.
-
+Las credenciales de base de datos y variables sensibles se manejan mediante un archivo `.env`, el cual **no se incluye en el repositorio** por motivos de seguridad.
 ---
 
-## 📌 Estado del proyecto
+## Estado del proyecto
 
 Proyecto desplegado y funcional en InfinityFree como parte de mi portafolio de desarrollo web.
 
 ---
 
-## 👤 Autor
+## Autor
 
 Desarrollado por Arnoldo Juarez
